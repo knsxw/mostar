@@ -1,0 +1,18 @@
+.cinema-scroll { position: relative; height: calc(100vh + 3700px); }
+.stage { position: sticky; top: 0; height: 100vh; min-height: 620px; overflow: hidden; isolation: isolate; background: #7fb4d4; }
+.world, .back-stack, .sky-img, .shade, .scene-img, .site-header, .sights-slider, .sights-controls, .hero-title, .intro-copy, .story-panel { position: absolute; }
+.world { inset: 0; overflow: hidden; background: #79b7dd; }
+.site-header { z-index: 10; top: 0; left: 0; right: 0; display: grid; grid-template-columns: minmax(260px,1fr) auto minmax(260px,1fr); align-items: center; gap: 32px; padding: 32px; color: rgba(253,241,225,0.86); pointer-events: auto; }
+.site-logo { justify-self: start; font-family: "Ogg Medium", serif; font-size: 24px; line-height: 1; font-weight: 500; color: rgba(253,241,225,0.92); text-decoration: none; white-space: nowrap; }
+.site-nav { display: flex; justify-content: center; gap: clamp(24px, 2.2vw, 44px); }
+.site-nav a, .language-switcher { color: rgba(253,241,225,0.86); font-weight: 700; line-height: 1; text-shadow: 0 2px 16px rgba(0,0,0,0.2); }
+.site-nav a { font-size: 20px; font-weight: 400; text-decoration: none; }
+.language-switcher { justify-self: end; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0; background: transparent; font-size: 16px; cursor: pointer; }
+.language-switcher span { display: inline-flex; line-height: 1; }
+.scene-img { display: block; user-select: none; -webkit-user-drag: none; will-change: transform, opacity, filter; pointer-events: none; }
+.sky-img { z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: none; filter: blur(var(--blur-px)) brightness(var(--back-brightness)); }
+.back-stack { z-index: 1; top: 0; bottom: 0; left: -3vw; right: -3vw; opacity: var(--back-opacity); transform: translate3d(var(--back-x), var(--back-y), 0) scale(var(--back-scale)); transform-origin: 50% 100%; will-change: transform, filter, opacity; }
+.back-img { inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(var(--blur-px)) brightness(var(--back-brightness)); }
+.back-bazaar, .back-four { top: auto; bottom: 0; left: 48%; right: auto; width: 112%; height: auto; object-fit: contain; }
+.back-bazaar { z-index: 3; opacity: 1; filter: blur(var(--bazaar-blur-px)) brightness(var(--bazaar-brightness)) saturate(var(--bazaar-saturation)); transform: translate3d(-50%, var(--bazaar-y), 0) scale(0.86); }
+.back-four { z-index: 1; opacity: 0.72; mix-blend-mode: screen; transform: translate3d(-50%, calc(var(--four-y) - 110px), 0) scale(var(--four-scale)); }
